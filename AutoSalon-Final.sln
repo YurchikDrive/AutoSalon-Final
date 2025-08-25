@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "AutoSalon-Final(1)", "..\..\..\..\..\AutoSalon-Final\", "{5D264EE0-2FC3-6368-3957-DA1B06C6867D}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_60598"
+		Debug.AspNetCompiler.PhysicalPath = "..\..\..\..\..\AutoSalon-Final\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_60598\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_60598"
+		Release.AspNetCompiler.PhysicalPath = "..\..\..\..\..\AutoSalon-Final\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_60598\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "60598"
+		SlnRelativePath = "..\..\..\..\..\AutoSalon-Final\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5D264EE0-2FC3-6368-3957-DA1B06C6867D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D264EE0-2FC3-6368-3957-DA1B06C6867D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7146E5FB-5E4B-4BC3-93EE-EEB2752A8F54}
+	EndGlobalSection
+EndGlobal
